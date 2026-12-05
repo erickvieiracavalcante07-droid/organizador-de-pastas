@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizador de Pastas: sua pasta Downloads em ordem</title>
+<meta name="description" content="Programa gratuito para Windows que separa os arquivos soltos de uma pasta em subpastas por tipo. Simule antes, desfaça depois.">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{
+  --bg:#f6f8fb; --panel:#ffffff; --ink:#0f172a; --muted:#475569; --line:#dbe3ee;
+  --blue:#2563eb; --blue-hover:#1d4ed8; --on-blue:#ffffff; --folder:#facc15; --soft:#eaf0fa;
+  --font:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0b1220; --panel:#111b2e; --ink:#e8eefc; --muted:#9fb0cc; --line:#23324d;
+         --blue:#3b82f6; --blue-hover:#60a5fa; --on-blue:#07101f; --soft:#16233b; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+header nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-weight:600}
+header nav a:hover{color:var(--ink)}
+
+.btn{display:inline-block;background:var(--blue);color:var(--on-blue);font:inherit;font-weight:700;
+  padding:14px 26px;border-radius:12px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--blue-hover)}
+.btn.small{padding:8px 16px;font-size:.95rem;border-radius:9px}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.btn.ghost:hover{background:var(--line)}
+.btn[disabled]{opacity:.45;cursor:default}
+
+.hero{display:grid;gap:48px;align-items:center;padding:40px 0 72px}
+@media (min-width:900px){ .hero{grid-template-columns:1.05fr 1fr;padding-top:64px} }
+h1{font-size:clamp(2.3rem,5.4vw,3.7rem);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:0 0 20px}
+.lead{font-size:1.2rem;color:var(--muted);max-width:34em;margin:0 0 28px}
+.cta-note{display:block;margin-top:12px;color:var(--muted);font-size:.95rem}
+
+/* janela de demonstração */
+.win{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:0 18px 50px -20px rgba(15,23,42,.35)}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--soft);font-size:.9rem;font-weight:600}
+.bar img{width:18px;height:18px;border-radius:4px}
+.tools{display:flex;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);align-items:center}
+.path{flex:1;min-width:0;padding:7px 10px;border:1px solid var(--line);border-radius:8px;font-size:.9rem;color:var(--muted);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.list{height:310px;overflow:auto;padding:8px 14px;font-size:.95rem}
+.row{display:flex;align-items:center;gap:10px;padding:5px 0}
+.row.file::before{content:"";width:12px;height:14px;border-radius:2px;background:var(--line);flex:none}
+.row.in{padding-left:22px;color:var(--muted)}
+.row.in::before{background:var(--soft)}
+.row.head{margin-top:8px;font-weight:700}
+.dot{width:12px;height:12px;border-radius:4px;flex:none}
+.status{padding:9px 14px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.try{margin:12px 2px 0;font-size:.95rem;color:var(--muted)}
+
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.6rem,3.2vw,2.1rem);letter-spacing:-.02em;line-height:1.15;margin:0 0 28px}
+.two{display:grid;gap:40px}
+@media (min-width:900px){ .two{grid-template-columns:1fr 1.4fr} }
+.two h2{margin-bottom:12px}
+.two p.sub{color:var(--muted);margin:0;max-width:26em}
+
+
+.prints{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.prints figure{margin:0}
+.prints img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;
+  box-shadow:0 12px 34px -18px rgba(15,23,42,.45)}
+.prints figcaption{margin-top:12px;color:var(--muted);font-size:.98rem;max-width:30em}
+.prints figcaption strong{color:var(--ink)}
+
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:4px 16px;padding:0 0 26px}
+ol.steps li::before{content:counter(s);grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--blue);
+  color:var(--on-blue);display:grid;place-items:center;font-weight:800}
+ol.steps strong{font-size:1.15rem;align-self:end}
+ol.steps span{color:var(--muted)}
+
+dl.cats{margin:0;display:grid;gap:0}
+dl.cats div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+dl.cats dt{display:flex;align-items:center;gap:10px;font-weight:700}
+dl.cats dd{margin:0;color:var(--muted);font-size:.98rem;overflow-wrap:anywhere}
+@media (max-width:520px){ dl.cats div{grid-template-columns:1fr} }
+
+ul.safe{list-style:none;margin:0;padding:0}
+ul.safe li{padding:14px 0;border-bottom:1px solid var(--line)}
+ul.safe strong{display:block}
+ul.safe span{color:var(--muted)}
+
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-weight:400;font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:12px 0 0;color:var(--muted);max-width:40em}
+
+.final{text-align:left}
+.final h2{margin-bottom:12px}
+.final p{color:var(--muted);margin:0 0 24px}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#topo"><img src="data:image/png;base64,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" alt="">Organizador de Pastas</a>
+    <nav><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
+  </div>
+</header>
+
+<main id="topo">
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Sua pasta Downloads em ordem, em um clique.</h1>
+      <p class="lead">O Organizador de Pastas separa os arquivos soltos em subpastas por tipo. Você vê o que vai acontecer antes de mover qualquer coisa e pode desfazer depois.</p>
+      <a class="btn" href="organizador_janela.exe" download>Baixar para Windows</a>
+      <span class="cta-note">Versão beta. Um único arquivo, sem instalação.</span>
+    </div>
+    <div>
+      <div class="win" role="group" aria-label="Demonstração do programa">
+        <div class="bar"><img src="data:image/png;base64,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" alt="">Organizador de Pastas</div>
+        <div class="tools">
+          <div class="path">C:\Users\você\Downloads</div>
+          <button class="btn small" id="organizar" type="button">Organizar</button>
+          <button class="btn small ghost" id="desfazer" type="button" disabled>Desfazer</button>
+        </div>
+        <div class="list" id="lista"></div>
+        <div class="status" id="status" aria-live="polite"></div>
+      </div>
+      <p class="try">Esta é uma demonstração. Clique em Organizar para ver o resultado.</p>
+    </div>
+  </div>
+</div>
+
+<section id="prints">
+  <div class="wrap">
+    <h2>O programa de verdade</h2>
+    <div class="prints">
+      <figure>
+        <img src="print-simular.png" width="640" height="300" alt="Janela do Organizador de Pastas mostrando a simulação: três arquivos seriam movidos para Documentos, Imagens e Compactados.">
+        <figcaption><strong>Simular</strong> lista o que seria movido e para onde, sem mexer em nada.</figcaption>
+      </figure>
+      <figure>
+        <img src="print-organizar.png" width="640" height="300" alt="Janela do Organizador de Pastas depois de organizar: o log mostra os três arquivos movidos.">
+        <figcaption><strong>Organizar</strong> move os arquivos e registra cada um no log.</figcaption>
+      </figure>
+      <figure>
+        <img src="print-pastas.png" width="574" height="150" alt="Explorador de Arquivos do Windows mostrando as pastas Compactados, Documentos e Imagens criadas.">
+        <figcaption>As subpastas aparecem na pasta que você escolheu.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap two">
+    <div><h2>Como funciona</h2><p class="sub">Três passos, e a primeira vez leva menos de um minuto.</p></div>
+    <ol class="steps">
+      <li><strong>Baixe e abra</strong><span>É um único arquivo .exe. Dê dois cliques e a janela abre, sem instalar nada.</span></li>
+      <li><strong>Escolha a pasta</strong><span>Ele já vem com a sua pasta Downloads. Clique em Escolher para usar qualquer outra.</span></li>
+      <li><strong>Simule e organize</strong><span>Simular mostra o que seria movido, sem mexer em nada. Organizar move os arquivos de verdade.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div><h2>Para onde cada arquivo vai</h2><p class="sub">Cada tipo ganha a sua subpasta, criada na hora se ainda não existir.</p></div>
+    <dl class="cats" id="cats"></dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div><h2>Feito para não dar susto</h2><p class="sub">Mexer nos seus arquivos exige cuidado. Por isso:</p></div>
+    <ul class="safe">
+      <li><strong>Simula antes</strong><span>Veja a lista completa do que seria movido antes de confirmar.</span></li>
+      <li><strong>Desfaz a última organização</strong><span>Devolve cada arquivo ao lugar de origem e apaga as pastas vazias que ele mesmo criou.</span></li>
+      <li><strong>Nunca sobrescreve</strong><span>Se já existe um arquivo com o mesmo nome, o novo vira “nome (1)”.</span></li>
+      <li><strong>Respeita downloads em andamento</strong><span>Arquivos incompletos (.crdownload, .part e .tmp) ficam onde estão.</span></li>
+      <li><strong>Só mexe nos arquivos soltos</strong><span>As subpastas que você já tem não são tocadas.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap two">
+    <div><h2>Dúvidas</h2></div>
+    <div>
+      <details><summary>O Windows mostrou um aviso ao abrir. É seguro?</summary>
+        <p>O Windows costuma avisar sobre programas novos que ainda não têm assinatura digital. Se aparecer “O Windows protegeu seu computador”, clique em Mais informações e depois em Executar assim mesmo. Baixe o programa só deste site.</p></details>
+      <details><summary>Preciso instalar o Python ou algo mais?</summary>
+        <p>Não. O programa já traz tudo o que precisa dentro do próprio arquivo.</p></details>
+      <details><summary>Funciona em outras pastas além de Downloads?</summary>
+        <p>Funciona. Clique em Escolher e selecione a Área de Trabalho, Documentos ou qualquer outra pasta.</p></details>
+      <details><summary>E se eu me arrepender depois de organizar?</summary>
+        <p>Clique em Desfazer logo em seguida. O programa guarda apenas a última organização, então, se você fechar a janela, o histórico se perde.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Pronto para arrumar seus Downloads?</h2>
+    <p>Baixe, abra e clique em Simular para ver como fica.</p>
+    <a class="btn" href="organizador_janela.exe" download>Baixar para Windows</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Feito por Erick. Organizador de Pastas, versão beta, para Windows.</div></footer>
+
+<script>
+const cor = {Imagens:"#ef4444",Videos:"#8b5cf6",Musicas:"#22c55e",Documentos:"#3b82f6",Compactados:"#f59e0b",Programas:"#64748b"};
+const ext = {
+  Imagens:".jpg .jpeg .png .gif .bmp .webp .svg .ico",
+  Videos:".mp4 .mkv .avi .mov .wmv .flv .webm",
+  Musicas:".mp3 .wav .flac .ogg .m4a .aac",
+  Documentos:".pdf .doc .docx .txt .xls .xlsx .ppt .pptx .csv .odt",
+  Compactados:".zip .rar .7z .tar .gz",
+  Programas:".exe .msi .bat"
+};
+const arquivos = [
+  ["foto-praia.jpg","Imagens"],["relatorio.pdf","Documentos"],["musica.mp3","Musicas"],
+  ["instalador.exe","Programas"],["video-ferias.mp4","Videos"],["trabalho.docx","Documentos"],
+  ["wallpaper.png","Imagens"],["fotos.zip","Compactados"],["aula.mp4","Videos"],["notas.txt","Documentos"]
+];
+const lista = document.getElementById("lista"), status = document.getElementById("status");
+const bOrg = document.getElementById("organizar"), bDes = document.getElementById("desfazer");
+
+function linha(cls, html){ const d = document.createElement("div"); d.className = "row " + cls; d.innerHTML = html; lista.appendChild(d); }
+function desenhar(organizado){
+  lista.innerHTML = "";
+  if(!organizado){
+    arquivos.forEach(a => linha("file", a[0]));
+    status.textContent = arquivos.length + " arquivos soltos.";
+  } else {
+    Object.keys(cor).forEach(c => {
+      const itens = arquivos.filter(a => a[1] === c);
+      if(!itens.length) return;
+      linha("head", '<span class="dot" style="background:' + cor[c] + '"></span>' + c + "/");
+      itens.forEach(a => linha("file in", a[0]));
+    });
+    status.textContent = arquivos.length + " arquivos movidos.";
+  }
+  bOrg.disabled = organizado; bDes.disabled = !organizado;
+}
+bOrg.addEventListener("click", () => desenhar(true));
+bDes.addEventListener("click", () => desenhar(false));
+desenhar(false);
+
+const cats = document.getElementById("cats");
+Object.keys(ext).forEach(c => {
+  const d = document.createElement("div");
+  d.innerHTML = '<dt><span class="dot" style="background:' + cor[c] + '"></span>' + c + "</dt><dd>" + ext[c] + "</dd>";
+  cats.appendChild(d);
+});
+const o = document.createElement("div");
+o.innerHTML = '<dt><span class="dot" style="background:#94a3b8"></span>Outros</dt><dd>Todo o resto que não se encaixa nas pastas acima.</dd>';
+cats.appendChild(o);
+</script>
+</body>
+</html>
